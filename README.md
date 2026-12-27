@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/qu4rk-ascii-flash.gif" width="720" alt="Animated bright-purple ASCII art spelling QU4RK with a soft purple backglow. The wordmark wipes to dim ghost letters, a bright light beam flashes through once, and the characters scramble back into place.">
+  <img src="./assets/readme/qu4rk-ascii-dark-flash.gif" width="720" alt="Animated bright-purple ASCII art spelling QU4RK with a soft purple backglow. The wordmark wipes to dim ghost letters, a bright beam flashes left to right across the dark lettering, then the characters scramble back into bright QU4RK.">
 </p>
 
 I'm Elias, a software engineer who likes working on AI tooling. It's most of what I spend my time on, along with a bit of website building. I also work on my own projects, mostly clean-room recompilations and ports. I'm based in Limassol, Cyprus.
