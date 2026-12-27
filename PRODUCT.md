@@ -24,4 +24,4 @@ Public repositories include Quarkstar, CacheSnipe, Talli, Qurst, BuildEffortless
 
 ## Confirmed Direction
 
-Plainspoken, text-first profile with one bright-purple ASCII header animation for QU4RK, rendered from `assets/readme/qu4rk-ascii.gif` with `assets/readme/qu4rk-ascii.svg` as the static fallback. Native Markdown below, with short project paragraphs and direct links. Avoid generated infographic boards, large project cards, badge rows, stats widgets, and promotional slogans.
+Plainspoken, text-first profile with one bright-purple ASCII header animation for QU4RK, rendered from `assets/readme/qu4rk-ascii-wave.gif` with `assets/readme/qu4rk-ascii.svg` as the static fallback. Native Markdown below, with short project paragraphs and direct links. Avoid generated infographic boards, large project cards, badge rows, stats widgets, and promotional slogans.
