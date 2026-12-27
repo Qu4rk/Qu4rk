@@ -1,6 +1,6 @@
 # Profile artwork
 
-The current README uses one image: `qu4rk-ascii.gif`, an animated bright-purple ASCII wordmark spelling `QU4RK` on a dark terminal background. The GIF cycles through four decode patterns in a random order: scatter, diagonal, left-to-right sweep, and top-down cascade. Each pass wipes the bright wordmark to dim ghost characters, then scrambles them back into place. The animation is 960 × 280, 460 frames at 25 FPS, 18.4 seconds, looping seamlessly. Its static fallback is `qu4rk-ascii.svg`.
+The current README uses one image: `qu4rk-ascii.gif`, an animated bright-purple ASCII wordmark spelling `QU4RK` on a dark terminal background. The GIF cycles through ten 4-second decode styles in a shuffled order: burst, rain, implode, wipe left-to-right, cascade down, diagonal bottom-left, wipe right-to-left, scatter, diagonal top-left, and cascade up. Each pass wipes the bright wordmark to dim ghost characters, then scrambles them back into place. The animation is 960 × 280, 1000 frames at 25 FPS, 40 seconds, looping seamlessly. Its static fallback is `qu4rk-ascii.svg`.
 
 The profile copy lives in `README.md` and links directly to each project. The previous QuarkMade artwork and nameplate remain in this folder for reference and rollback, but the current README does not reference them.
 

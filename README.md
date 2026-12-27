@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/qu4rk-ascii.gif" width="720" alt="Animated bright-purple ASCII art spelling QU4RK on a dark background, with characters scrambling into place left to right.">
+  <img src="./assets/readme/qu4rk-ascii.gif" width="720" alt="Animated bright-purple ASCII art spelling QU4RK on a dark background, resolving through ten different scramble animations.">
 </p>
 
 I'm Elias, a software engineer who likes working on AI tooling. It's most of what I spend my time on, along with a bit of website building. I also work on my own projects, mostly clean-room recompilations and ports. I'm based in Limassol, Cyprus.
