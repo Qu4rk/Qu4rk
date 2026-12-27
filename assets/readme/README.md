@@ -2,7 +2,7 @@
 
 The current README uses three images. The header is `qu4rk-ascii-dark-flash.gif`, an animated bright-purple ASCII wordmark spelling `QU4RK` on a dark terminal background. The wordmark has a soft two-layer purple backglow and a light-to-deep purple row gradient. It holds bright, wipes to dim ghost letters, then a bright lavender beam flashes left to right across the dark lettering once, returning each character to dark behind it. After the flash, a left-to-right scramble wave settles the wordmark back to bright. The scramble sequence is deterministic; there is no scatter motion or shuffled variant. The animation is 960 × 280, 135 frames at 25 FPS, 5.4 seconds, looping seamlessly. Its static fallback is `qu4rk-ascii.svg`.
 
-The two section-heading images are small ASCII animations: `ascii-projects.gif` (560 × 136, cyan `slant` lettering, center-out wipe to ghost followed by row-by-row scramble decode) and `ascii-websites.gif` (560 × 136, amber `standard` lettering, a shimmering glyph wave with a slight lift). Both loop seamlessly.
+The two section-heading images are small ASCII animations: `ascii-projects-normal.gif` (580 × 128, cyan upright ANSI Shadow lettering, center-out wipe to ghost followed by row-by-row scramble decode) and `ascii-websites-normal.gif` (580 × 128, amber upright ANSI Shadow lettering, a shimmering glyph wave with a slight lift). Both loop seamlessly.
 
 The profile copy lives in `README.md` and links directly to each project. The previous QuarkMade artwork and nameplate remain in this folder for reference and rollback, but the current README does not reference them.
 

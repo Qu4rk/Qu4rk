@@ -1,11 +1,11 @@
-<p align="center">
+<p align="left">
   <img src="./assets/readme/qu4rk-ascii-dark-flash.gif" width="720" alt="Animated bright-purple ASCII art spelling QU4RK with a soft purple backglow. The wordmark wipes to dim ghost letters, a bright beam flashes left to right across the dark lettering, then the characters scramble back into bright QU4RK.">
 </p>
 
 I'm Elias, a software engineer who likes working on AI tooling. It's most of what I spend my time on, along with a bit of website building. I also work on my own projects, mostly clean-room recompilations and ports. I'm based in Limassol, Cyprus.
 
 <p align="left">
-  <img src="./assets/readme/ascii-projects.gif" width="440" alt="Projects — cyan animated ASCII heading">
+  <img src="./assets/readme/ascii-projects-normal.gif" width="440" alt="Projects — cyan animated ASCII heading">
 </p>
 
 **[CacheSnipe](https://github.com/Qu4rk/CacheSnipe)** is an OpenCode plugin and CLI for seeing what DeepSeek's prompt cache is doing. It tracks cache hits, prefix breaks, and token costs, and can keep a stable prefix across turns. TypeScript.
@@ -17,7 +17,7 @@ I'm Elias, a software engineer who likes working on AI tooling. It's most of wha
 **[Qurst](https://github.com/Qu4rk/Qurst)** is a native NeoForge 26.3 port of Wurst Client for Minecraft Java 26.3. I'm working toward feature parity; no stable release yet.
 
 <p align="left">
-  <img src="./assets/readme/ascii-websites.gif" width="440" alt="Websites — amber animated ASCII heading">
+  <img src="./assets/readme/ascii-websites-normal.gif" width="440" alt="Websites — amber animated ASCII heading">
 </p>
 
 I also build websites. A few live ones:
