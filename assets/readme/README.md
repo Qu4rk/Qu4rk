@@ -1,8 +1,8 @@
 # Profile artwork
 
-The current README uses plain GitHub Markdown and no images. It links directly to the live projects and their source repositories.
+The current README uses one image: `qu4rk-ascii.gif`, an animated bright-purple ASCII wordmark spelling `QU4RK` on a dark terminal background. The characters decode in a left-to-right wave, hold, then wipe back and repeat. The animation is 960 × 280, 125 frames at 25 FPS, looping seamlessly. Its static fallback is `qu4rk-ascii.svg`.
 
-## Legacy assets
+The profile copy lives in `README.md` and links directly to each project. The previous QuarkMade artwork and nameplate remain in this folder for reference and rollback, but the current README does not reference them.
 
 The older `nameplate-chillax-medium.svg`, `hero.svg`, `hero.webp`, `signoff.svg`, `cachesnipe.svg`, `source/`, and `assets/*.svg` files come from earlier QuarkMade-themed profile designs. Their tokens were: background `#0B0A12`, white `#FFFFFF`, primary violet `#4442DB`, gold `#D4AF37`, lavender `#A594F9`; display lettering used Chillax Medium and Satoshi Regular. Run `npm install` and `npm run build:assets` from the repository root to regenerate the legacy assets. They are retained as source material, not used by the current README.
 

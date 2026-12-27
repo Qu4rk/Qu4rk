@@ -12,8 +12,9 @@ The profile is a short first-person introduction followed by plain project parag
 **Key Characteristics:**
 
 - One short opening paragraph: AI tooling, some website building, and personal projects in clean-room recompilation and ports.
+- A single animated bright-purple ASCII header for QU4RK above the introduction, with a static SVG fallback in the repository.
 - Project paragraphs written as plain sentences, with linked names and honest statuses.
-- No custom images or third-party widgets.
+- No other custom images or third-party widgets.
 - One review date and a hidden owner/trigger comment at the bottom.
 
 ## Typography
@@ -22,7 +23,7 @@ Use GitHub’s native Markdown hierarchy. `##` headings for Projects and Website
 
 ## Layout
 
-The README flows as: opening paragraph → Projects → Websites → a short paragraph for DomOS and Older work → contact line → review date.
+The README flows as: animated QU4RK ASCII header → opening paragraph → Projects → Websites → a short paragraph for DomOS and Older work → contact line → review date.
 
 ## Do’s and don’ts
 

@@ -12,7 +12,7 @@ The GitHub profile README for Elias Liasides (Qu4rk). It should give a developer
 
 ## Capabilities and Constraints
 
-GitHub-rendered Markdown with no custom images. Readable in light and dark themes and on mobile. Preserve factual project descriptions and useful destination links. No invented experience, metrics, endorsements, or availability claims. Local preview and diff precede publishing.
+GitHub-rendered Markdown with one animated ASCII header GIF and its static SVG fallback. Readable in light and dark themes and on mobile. Preserve factual project descriptions and useful destination links. No invented experience, metrics, endorsements, or availability claims. Local preview and diff precede publishing.
 
 ## Brand Commitments
 
@@ -24,4 +24,4 @@ Public repositories include Quarkstar, CacheSnipe, Talli, Qurst, BuildEffortless
 
 ## Confirmed Direction
 
-Plainspoken, text-first profile. Native Markdown only, with a few short project paragraphs and direct links. Avoid generated headers, infographic boards, large project cards, badge rows, stats widgets, and promotional slogans.
+Plainspoken, text-first profile with one bright-purple ASCII header animation for QU4RK, rendered from `assets/readme/qu4rk-ascii.gif` with `assets/readme/qu4rk-ascii.svg` as the static fallback. Native Markdown below, with short project paragraphs and direct links. Avoid generated infographic boards, large project cards, badge rows, stats widgets, and promotional slogans.
