@@ -1,73 +1,41 @@
-<p align="center">
-  <img src="./assets/readme/nameplate-chillax-medium.svg" width="480" alt="Quark">
-</p>
+I'm Elias Liasides (`Qu4rk`), a software engineer in Limassol, Cyprus. I work on clean-room native recompilers, prompt-cache tooling for coding agents, and voice software for classrooms. I also build the web interfaces around those projects.
 
 <p align="center">
-  <a href="https://qu4rk.github.io/QuarkMade/">QuarkMade</a> &nbsp; / &nbsp;
-  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
-  <a href="#the-toolkit">The toolkit</a> &nbsp; / &nbsp;
-  <a href="mailto:liasides.elias@gmail.com">Get in touch</a>
+  <img src="./assets/readme/qu4rk-hero.svg" width="100%" alt="Editorial header for Elias Liasides (Qu4rk) listing four layers of work: native, agents, voice, and interface.">
 </p>
 
-I'm **Elias**, the developer behind **[QuarkMade](https://qu4rk.github.io/QuarkMade/)**. I work across full-stack software and AI systems from **Limassol, Cyprus**. I build tools that make AI more useful, voice-driven products for real classrooms, and web experiences with a sense of place.
-
-I like working on both sides of a product: how it behaves underneath, and how it feels in someone's hands.
-
-## Selected work
-
-### CacheSnipe
-
-<a href="https://github.com/Qu4rk/CacheSnipe"><img src="./assets/readme/cachesnipe.svg" width="100%" alt="CacheSnipe: an OpenCode plugin for DeepSeek prompt caching. A conceptual diagram shows a stable repeated prefix as new content grows across turns."></a>
-
-**[CacheSnipe](https://github.com/Qu4rk/CacheSnipe) · Making repeated context count.** An OpenCode plugin that stabilizes DeepSeek prompt prefixes and tracks cache hits, prefix breaks, and token costs. Built for understanding what gets reused and why a cache breaks.
-
-`TypeScript` `OpenCode` `DeepSeek`
-
-### Talli
-
-**Classroom points, in the words you already say.** A voice-powered classroom copilot for primary school teachers in Cyprus. It turns spoken Greek praise and corrections into student points, with uncertain cues sent for review.
-
-<a href="https://github.com/Qu4rk/Talli"><img src="./assets/readme/talli.webp" width="100%" alt="Talli's actual classroom dashboard: class selection, voice-session launch, and lesson configuration. Screenshot uses fictional demo data."></a>
-
-<sub>Actual application screenshot, cropped to the session dashboard. Fictional demo names and scores.</sub>
-
-`Next.js` `TypeScript` `Deepgram` `Silero VAD` &nbsp; **[Explore Talli](https://github.com/Qu4rk/Talli)**
-
-### Chronotomi Wealth
-
-My flagship website for a luxury watch sourcing and private advisory business in Cyprus. Visitors can explore the collection, learn about the sourcing process, and make a private inquiry.
-
-<a href="https://www.chronotomi.com/"><img src="./assets/readme/chronotomi.webp" width="100%" alt="Chronotomi Wealth's live homepage with its watch movement background, collection navigation, and private sourcing introduction."></a>
-
-`JavaScript` `HTML` `CSS` &nbsp; **[Visit Chronotomi Wealth](https://www.chronotomi.com/)** · [Source](https://github.com/Qu4rk/chronotomi-wealth)
-
-### Lumina Living
-
-**A digital home for a Mediterranean residence.** A coastal property experience built around cinematic typography, scroll choreography, and the character of Cyprus.
-
-<a href="https://www.lumina-living.net/"><img src="./assets/readme/lumina.webp" width="100%" alt="Lumina Living's live website, featuring the Limassol coastline and large editorial typography."></a>
-
-`Next.js` `React` `GSAP` &nbsp; **[Visit the experience](https://www.lumina-living.net/)** · [Source](https://github.com/Qu4rk/LuminaLiving)
-
-### Also on my workbench
-
-- **[BuildEffortless](https://github.com/Qu4rk/build_effortless)** — A Flutter app for planning PC builds, comparing components, and saving configurations locally. `Flutter` `Dart` `SQLite`
-
-## The toolkit
-
-| Area | Tools I work with |
-| :--- | :--- |
-| Interfaces & motion | TypeScript, React, Next.js, GSAP, Tailwind CSS |
-| AI & voice | Python, DeepSeek, Deepgram, Silero VAD |
-| Mobile & data | Flutter, Dart, SQLite, SQL |
-| Systems | C#, Docker, Kubernetes |
-
-<br>
-
-<a href="mailto:liasides.elias@gmail.com"><img src="./assets/readme/signoff.svg" width="100%" alt="Let’s build something exceptional. QuarkMade — contact Elias at liasides.elias@gmail.com."></a>
+Three live interfaces from that work: Talli, Chronotomi Wealth, and Lumina Living.
 
 <p align="center">
-  <a href="mailto:liasides.elias@gmail.com">liasides.elias@gmail.com</a> &nbsp; / &nbsp;
-  <a href="https://qu4rk.github.io/QuarkMade/">Explore QuarkMade</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Qu4rk?tab=repositories">Repositories</a>
+  <img src="./assets/readme/qu4rk-workboard.webp" width="100%" alt="Screenshots of Talli's classroom dashboard, Chronotomi Wealth's watch advisory site, and Lumina Living's coastal residence site.">
 </p>
+
+## Work
+
+**[Quarkstar](https://github.com/Qu4rk/Quarkstar).** A clean-room recompiler for the iOS release of Gangstar Vegas 1.6.1. It takes your own compatible IPA through ARMv7/Thumb to C11 and builds a native Windows x64 executable locally. In development; there is no playable release yet.
+
+**[CacheSnipe](https://github.com/Qu4rk/CacheSnipe).** An OpenCode plugin and CLI that tracks DeepSeek prompt-cache hits, prefix breaks, and token cost, and can keep a stable prefix across turns. TypeScript.
+
+**[Talli](https://github.com/Qu4rk/Talli).** A voice classroom copilot for primary teachers in Cyprus. It turns spoken Greek praise and corrections into student points and queues uncertain matches for review. Next.js, Deepgram, Silero VAD.
+
+**[Qurst](https://github.com/Qu4rk/Qurst).** A native NeoForge 26.3 port of Wurst Client for Minecraft Java 26.3 and Java 25. Feature parity is in progress; there is no stable release yet.
+
+**DomOS.** I contribute to a private construction management platform for Cyprus contractors. 25 of my pull requests have merged, covering tenant schemas, role authorization, scheduling, permission-aware search, and shared workflows.
+
+## Web
+
+- **[Chronotomi Wealth](https://www.chronotomi.com/)** is a live site for private watch sourcing and advisory in Cyprus. [Source](https://github.com/Qu4rk/chronotomi-wealth)
+- **[Lumina Living](https://www.lumina-living.net/)** is a live site for a coastal residence, built with long scroll scenes and video transitions. [Source](https://github.com/Qu4rk/LuminaLiving)
+- **[QuarkMade](https://qu4rk.github.io/QuarkMade/)** is where I take on independent web design and development work.
+
+## Earlier
+
+**[BuildEffortless](https://github.com/Qu4rk/build_effortless).** A Flutter app for planning PC builds, comparing components, and saving configurations locally. Flutter, Dart, SQLite.
+
+## Elsewhere
+
+[Email](mailto:liasides.elias@gmail.com) · [All repositories](https://github.com/Qu4rk?tab=repositories)
+
+<sub>Last reviewed 2026-12-27. This page changes when a project ships or its status changes.</sub>
+
+<!-- Owner: Elias Liasides. Review triggers: new public release, new public project, or project status change. -->

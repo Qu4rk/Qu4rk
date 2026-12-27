@@ -2,51 +2,59 @@
 name: Qu4rk
 description: Elias Liasides’s GitHub profile
 colors:
-  notebook-purple: "#8957e5"
+  paper: "#F2ECDF"
+  ink: "#141310"
+  muted: "#5C574D"
+  signal: "#B84020"
 typography:
-  display:
-    fontFamily: "Chillax"
-    fontWeight: 500
-    fontSize: "68px"
+  display: "Georgia, Iowan Old Style, Times New Roman, serif"
+  body: "-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+  mono: "ui-monospace, SFMono-Regular, Menlo, monospace"
 components:
-  nameplate:
-    textColor: "{colors.notebook-purple}"
-    typography: "{typography.display}"
-    width: "480px"
-    height: "88px"
+  hero:
+    viewBox: "0 0 1200 440"
+    source: "assets/readme/qu4rk-hero.svg"
+  workboard:
+    viewBox: "0 0 1200 344"
+    source: "assets/readme/qu4rk-workboard.webp"
 ---
 
 ## Overview
 
-**Creative North Star: "QuarkMade profile"**
+**Creative North Star: “Work by layer”**
 
-Elias introduces himself in the first person and lets readers inspect what he builds. A purple signature opens the page. The rest reads like a GitHub README, with project names, implementation details and links to the code.
+Elias’s profile opens with a plain first-person positioning sentence, then a warm-paper identity board that maps four layers of his work: native, agents, voice, and interface. A single strip of real interfaces gives proof before the project list. The rest of the page is native GitHub Markdown: named projects, honest statuses, and links to the code or live site.
 
 **Key Characteristics:**
-- Purple lettering on a transparent background.
-- Native Markdown headings, paragraphs, lists and links.
-- A real classroom dashboard with a caption identifying its fictional data.
+
+- Warm paper and ink with one burnt-orange accent.
+- Serif display type for the name, system sans for descriptions, monospace for coordinates and layer labels.
+- Four-layer work map: `NATIVE`, `AGENTS`, `VOICE`, `INTERFACE`.
+- Two local images maximum: hero and a compact proof board.
+- Direct links rather than decorative badges, counters, or animated widgets.
 
 ## Colors
 
-Reserve notebook purple for Elias’s name. GitHub supplies the page background, text, link colors and focus indicators for the reader’s theme. Preserve the application colors inside screenshots.
+Paper `#F2ECDF` is the card background. Ink `#141310` carries the name and primary text. Muted `#5C574D` carries secondary descriptions. Burnt orange `#B84020` marks the layer nodes and indexes. Keep contrast on the paper card and do not add gradients.
 
 ## Typography
 
-The nameplate uses outlined Chillax Medium. Its display size is measured in the SVG’s native coordinate space and scales with the image. Use GitHub’s body type for prose, level-two headings for sections and linked level-three headings for featured projects.
+Use Georgia for the display name and the short italic line. Use the system sans stack for project descriptions. Use ui-monospace for the metadata row, layer indexes, and workboard labels. Keep body copy in GitHub’s native Markdown type.
 
 ## Layout
 
-Center the compact purple nameplate and navigation. Follow with the original introduction, selected project showcases, additional work, toolkit table, and illustrated contact footer. Let links wrap on narrow screens and scale images within the reading column.
+The README flows as: plain positioning sentence → 1200 × 440 hero → short proof caption → 1200 × 344 workboard → Work → Web → Earlier → Elsewhere. Keep images full width inside GitHub’s reading column and keep all essential information in Markdown and alt text.
 
 ## Components
 
-- **Nameplate.** Center the transparent SVG in the opening paragraph. Use “Elias Liasides” as the image alternative.
-- **Project entry.** Link the project name to its repository. Describe what the software does before listing its tools. CacheSnipe includes its existing conceptual prefix diagram.
-- **Application screenshot.** Talli’s full-column image links to its repository. The caption identifies the fictional student data. Lumina Living also retains its real website screenshot.
+- **Layer map.** Four rows on a thin vertical rule. Each row has an index, a project name, and one concrete descriptor. The four rows are native (Quarkstar, Qurst), agents (CacheSnipe), voice (Talli), and interface (Chronotomi, Lumina, QuarkMade).
+- **Proof board.** Three real screenshots: Talli, Chronotomi Wealth, and Lumina Living. Each has a monospace label beneath it.
+- **Project entry.** A linked name in bold, followed by a short factual description and current status where relevant. No badges, emoji, or testimonials.
 
-## Do's and Don'ts
+## Do’s and don’ts
 
-- Do keep project descriptions specific enough for a developer to understand the implementation.
-- Do give screenshots descriptive alternatives and record their sources.
-- Don't turn native links into image badges.
+- Do keep project descriptions short and verifiable.
+- Do update the hero/workboard when the public portfolio changes.
+- Do keep the review date and trigger comment current.
+- Don’t add stats cards, visitor counters, streak widgets, or third-party images.
+- Don’t restore the purple nameplate or large rounded QuarkMade project cards without a new design pass.
