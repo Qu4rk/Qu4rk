@@ -12,7 +12,7 @@ The profile is a short first-person introduction followed by plain project parag
 **Key Characteristics:**
 
 - One short opening paragraph: AI tooling, some website building, and personal projects in clean-room recompilation and ports.
-- A single animated bright-purple ASCII header for QU4RK above the introduction, with a static SVG fallback in the repository.
+- A single animated bright-purple ASCII header for QU4RK above the introduction, with a soft purple backglow and a static SVG fallback in the repository.
 - Project paragraphs written as plain sentences, with linked names and honest statuses.
 - No other custom images or third-party widgets.
 - One review date and a hidden owner/trigger comment at the bottom.
