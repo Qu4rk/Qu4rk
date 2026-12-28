@@ -16,6 +16,8 @@ I'm Elias, a software engineer who likes working on AI tooling. It's most of wha
 
 **[Qurst](https://github.com/Qu4rk/Qurst)** is a native NeoForge 26.3 port of Wurst Client for Minecraft Java 26.3. I'm working toward feature parity; no stable release yet.
 
+**[Frontdrop](https://github.com/Qu4rk/Frontdrop)** is a macOS app for animated wallpapers. It comes with original Metal scenes, and you can browse community wallpapers or use your own videos.
+
 <p align="left">
   <img src="./assets/readme/ascii-websites-normal.gif" width="440" alt="Websites — amber animated ASCII heading">
 </p>
